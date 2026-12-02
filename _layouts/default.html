@@ -16,7 +16,7 @@
 <meta property="og:title" content="{{ titre_page | strip | escape }}">
 <meta property="og:description" content="{{ desc_page | escape }}">
 <meta property="og:url" content="{{ url_page }}">
-{% if g.photo_bandeau != blank %}<meta property="og:image" content="{{ site.url }}{{ g.photo_bandeau }}">
+{% assign img_partage = site.data.accueil.photo_bandeau | default: g.photo_bandeau %}{% if img_partage != blank %}<meta property="og:image" content="{{ site.url }}{{ img_partage }}">
 <meta name="twitter:card" content="summary_large_image">{% endif %}
 {% if g.logo != blank %}<link rel="icon" href="{{ g.logo }}">
 <link rel="apple-touch-icon" href="{{ g.logo }}">{% endif %}
