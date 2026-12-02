@@ -13,9 +13,8 @@ content:
     type: file
     path: _data/accueil.yml
     format: yaml
-    description: "Les dates et le lieu se modifient dans « 3. Édition », les chiffres, photos, vidéo et articles dans « 4. Archives », les logos dans « 5. Partenaires ». Le menu et le bas de page se modifient dans « Réglages »."
     fields:
-      - { name: photo_bandeau, label: "Grand bandeau en haut de page", type: image, description: "Image large et horizontale (format paysage)." }
+      - { name: photo_bandeau, label: "Grand bandeau en haut de page", type: image, description: "Image large et horizontale. À savoir : dates et lieu dans « 3. Édition », chiffres, photos, vidéo et articles dans « 4. Archives », logos dans « 5. Partenaires », menu et bas de page dans « Réglages »." }
       - { name: accroche, label: "Phrase d’accroche (sous les dates)", type: rich-text, options: { switcher: false, media: false } }
       - { name: organise_par, label: "Phrase « Organisé par… »", type: rich-text, options: { switcher: false, media: false } }
       - { name: bouton_inscription, label: "Bouton vert (mène à HelloAsso)", type: string }
@@ -298,7 +297,6 @@ content:
   # ---------------------------------------------------------------- RÉGLAGES
   - name: general
     label: "Réglages : logo, menu, bas de page et Google"
-    description: "Un champ laissé vide garde le texte actuel du site."
     type: file
     path: _data/general.yml
     format: yaml
