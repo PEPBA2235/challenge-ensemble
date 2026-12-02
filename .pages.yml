@@ -185,7 +185,7 @@ content:
     path: _editions
     format: yaml-frontmatter
     filename: "{primary}.md"
-        view: { primary: annee, sort: [annee], default: { sort: annee, order: desc } }
+    view: { primary: annee, sort: [annee], default: { sort: annee, order: desc } }
     fields:
       - { name: annee, label: "Année", type: number, required: true }
       - { name: sous_titre, label: "Phrase sous le titre", type: rich-text, options: { switcher: false, media: false } }
