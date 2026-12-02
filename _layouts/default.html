@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">{% endif %}
 {% if g.logo != blank %}<link rel="icon" href="{{ g.logo }}">
 <link rel="apple-touch-icon" href="{{ g.logo }}">{% endif %}
-{% if g.google_verification and g.google_verification != "" %}<meta name="google-site-verification" content="{{ g.google_verification | strip }}">{% endif %}
+{% assign gv = g.google_verification | default: "" | strip_newlines | strip %}{% if gv contains "content=" %}{% assign gv = gv | split: 'content="' | last | split: '"' | first %}{% endif %}{% assign gv = gv | strip %}{% if gv != "" %}<meta name="google-site-verification" content="{{ gv }}">{% endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
