@@ -41,6 +41,13 @@ liste:
     logo: /images/cropped-cropped-sans-titre-2-recupere-300x300.webp
     lien: https://pordicbinicfc.fr/
     categorie: Co-organisateur
+  - nom: La mairie de Pordic
+    lien: https://www.pordic.fr/
+    categorie: Partenaires financiers et institutionnels
+  - nom: La mairie de Binic Etables Sur Mer
+    logo: /images/images.png
+    lien: https://www.binic-etables-sur-mer.fr
+    categorie: Partenaires financiers et institutionnels
 titre_devenir: Devenir partenaire
 devenir: Vous souhaitez soutenir le Challenge Ensemble ? Contactez-nous.
 bouton_devenir: Nous contacter
